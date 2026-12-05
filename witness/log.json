@@ -1736,9 +1736,33 @@
       "prev_hash": "271fb899959bc860deb3bd4d8fe2abdf9bd1a97fbac9b2413cc4b7f7d65e279e",
       "created_at": 1796335651827,
       "signature": "WoXXzX0CcEExRVwy_cS6CdG18QDJ8E8DWs4jMXHKQPNDalXTHxnGFZyNX2MZI0sRcWX5IXLDnj8rxW4_Xz-tAA"
+    },
+    {
+      "seq": 249,
+      "mark_hash": "135d0359cddd616d348ca9152b3d61794544d7c346d406eec171b9b8a9c89110",
+      "prev_hash": "57428869ce2119e0805784bf3c215b5a367dad98e8296f0ed77e64fa44c8c2ac",
+      "created_at": 1796382454180,
+      "signature": "PGbBfUI5UxO42WALOp3mzB0hmCe28QsUnK4IhplSY1dX5U1yQn3muAABMPYhNLU6mP6LmkNUZbXsibPF_LVUDA"
+    },
+    {
+      "seq": 250,
+      "mark_hash": "f9c8816a8d6e600dd530de36dce171bd773d5569e47737f7daa336c3410613dd",
+      "prev_hash": "135d0359cddd616d348ca9152b3d61794544d7c346d406eec171b9b8a9c89110",
+      "created_at": 1796447251629,
+      "signature": "BeyWNLypeXJbvMruSO2Jxt71oozXIsookkQHylI1Fe4OrNrqKfztT_InV7iPZtaUgWhUkhgjHI82JCaDJoSdCg"
     }
   ],
   "archived_copies": [
+    {
+      "day": "2026-12-05",
+      "up_to_seq": 249,
+      "url": "https://web.archive.org/web/20261205000732/https://osmarks.com/log"
+    },
+    {
+      "day": "2026-12-04",
+      "up_to_seq": 248,
+      "url": "https://web.archive.org/web/20261204050733/https://osmarks.com/log"
+    },
     {
       "day": "2026-11-26",
       "up_to_seq": 233,
